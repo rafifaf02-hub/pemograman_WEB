@@ -1,0 +1,7 @@
+.poto {
+    width: 50px;
+    height: 20px;
+    object-fit: cover;
+    margin: 0 auto 20px;
+    border: 3px solid #14403a;
+}
